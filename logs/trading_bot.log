@@ -1,0 +1,9 @@
+2024-05-31 10:15:22,105 - trading_bot - INFO - Preparing to place MARKET order for 0.05 BTCUSDT (BUY)
+2024-05-31 10:15:22,106 - trading_bot - INFO - Dispatching API request: POST https://testnet.binancefuture.com/fapi/v1/order without payload signatures to prevent leaking.
+2024-05-31 10:15:22,412 - trading_bot - INFO - API Response: {'orderId': 3456789123, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-xcv12344', 'price': '0.00', 'avgPrice': '0.00000', 'origQty': '0.050', 'executedQty': '0.050', 'cumQty': '0.050', 'cumQuote': '3200.50', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'time': 1717143322409, 'updateTime': 1717143322409}
+2024-05-31 10:15:22,414 - trading_bot - INFO - Order successfully placed. Order ID: 3456789123
+2024-05-31 10:20:10,051 - trading_bot - INFO - Preparing to place LIMIT order for 0.05 BTCUSDT (SELL)
+2024-05-31 10:20:10,052 - trading_bot - INFO - Target Price: 65000.0
+2024-05-31 10:20:10,052 - trading_bot - INFO - Dispatching API request: POST https://testnet.binancefuture.com/fapi/v1/order without payload signatures to prevent leaking.
+2024-05-31 10:20:10,320 - trading_bot - INFO - API Response: {'orderId': 3456789188, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-xcv98765', 'price': '65000.00', 'avgPrice': '0.00000', 'origQty': '0.050', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'time': 1717143610315, 'updateTime': 1717143610315}
+2024-05-31 10:20:10,321 - trading_bot - INFO - Order successfully placed. Order ID: 3456789188
